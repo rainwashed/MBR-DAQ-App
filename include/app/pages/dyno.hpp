@@ -21,10 +21,7 @@ class dyno_page : public page {
 
   private:
     void DrawLHS(const telemetry_data& data);
-    void DrawRHS(gsl::span<const double> time,
-                 gsl::span<const double> force,
-                 gsl::span<const double> displacement,
-                 gsl::span<const double> velocity);
+    void DrawRHS(gsl::span<const double> force, gsl::span<const double> velocity);
 
   private:
     utils::text_drawers text_drawer_;
